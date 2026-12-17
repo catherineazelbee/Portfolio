@@ -13,6 +13,7 @@ import ChasmsCall from './pages/projects/ChasmsCall'
 import Dungeon from './pages/projects/Dungeon'
 import MindysRoom from './pages/projects/MindysRoom'
 import DreamSequence from './pages/projects/DreamSequence'
+import SD9 from './pages/projects/SD9'
 
 // Jump to the top on every route change
 function ScrollToTop() {
@@ -42,6 +43,9 @@ function App() {
         <Route path="/animation/dungeon" element={<Dungeon />} />
         <Route path="/animation/mindys-room" element={<MindysRoom />} />
         <Route path="/animation/dream-sequence" element={<DreamSequence />} />
+
+        {/* Unlisted, password-protected page: not linked from anywhere */}
+        <Route path="/sd9" element={<SD9 />} />
       </Routes>
     </BrowserRouter>
   )
