@@ -40,7 +40,6 @@
 }
 
 .title {
-  font-family: 'Outfit', sans-serif;
   font-size: 20px;
   color: var(--text-dark, #2d2a3e);
   display: flex;
@@ -58,14 +57,12 @@
 }
 
 .title h1 {
-  font-family: 'Outfit', sans-serif;
   font-size: 42px;
   font-weight: 700;
   margin-bottom: 10px;
 }
 
 .small-title {
-  font-family: 'Outfit', sans-serif;
   color: var(--text-dark, #2d2a3e);
   display: flex;
   flex-direction: column;
@@ -86,7 +83,6 @@
 }
 
 .credit {
-  font-family: 'Outfit', sans-serif;
   font-size: 15px;
   color: var(--text-medium, #5a5670);
   line-height: 1.8;
@@ -100,7 +96,6 @@
 }
 
 .project-info-container {
-  font-family: 'Outfit', sans-serif;
   color: var(--text-dark, #2d2a3e);
   display: flex;
   flex-direction: column;
@@ -117,7 +112,6 @@
 
 .project-info-text {
   max-width: 800px;
-  font-family: 'Outfit', sans-serif;
   font-size: 16px;
   line-height: 1.8;
   color: var(--text-medium, #5a5670);
@@ -150,32 +144,8 @@
   box-shadow: 0 4px 20px rgba(107, 91, 149, 0.1);
 }
 
-.project-info-img-large2 {
-  max-width: 200px;
-  height: auto;
-  border-radius: 10px;
-}
-
-.project-info-img-small {
-  max-height: 300px;
-  width: auto;
-  border-radius: 10px;
-  transition: transform 0.3s ease;
-}
-
-.project-info-img-small:hover {
-  transform: scale(1.02);
-}
-
-.project-info-img-small2 {
-  max-width: 400px;
-  height: auto;
-  border-radius: 10px;
-}
-
 .project-info-quote-container {
   max-width: 700px;
-  font-family: 'Outfit', sans-serif;
   font-size: 18px;
   line-height: 1.8;
   color: var(--text-medium, #5a5670);
@@ -278,4 +248,83 @@
   .small-title h4 {
     font-size: 16px;
   }
+}
+/* ========================================
+   PASSWORD GATE (protected pages)
+   ======================================== */
+.password-gate {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px 60px;
+}
+
+.password-form {
+  width: 100%;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding: 40px 32px;
+  background-color: var(--purple-light);
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(75, 75, 75, 0.3);
+  text-align: center;
+}
+
+.password-form h1 {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-dark);
+}
+
+.password-form p {
+  color: var(--text-medium);
+}
+
+.password-input {
+  width: 100%;
+  padding: 12px 18px;
+  border: 2px solid transparent;
+  border-radius: 50px;
+  background-color: var(--white);
+  color: var(--text-dark);
+  font-size: 16px;
+  text-align: center;
+}
+
+.password-input:focus {
+  outline: none;
+  border-color: var(--purple-accent);
+}
+
+.password-input[aria-invalid='true'] {
+  border-color: #b3261e;
+}
+
+.password-form .password-error {
+  color: #b3261e;
+  font-size: 14px;
+}
+
+.password-submit {
+  padding: 12px 36px;
+  border-radius: 50px;
+  background-color: var(--purple-accent);
+  color: var(--white);
+  font-size: 16px;
+  font-weight: 600;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.password-submit:hover:not(:disabled) {
+  background-color: var(--purple-deep);
+  transform: translateY(-2px);
+}
+
+.password-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
 }

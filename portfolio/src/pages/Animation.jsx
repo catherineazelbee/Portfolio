@@ -1,6 +1,6 @@
 import Navbar from '../components/Navbar'
 import VideoCard from '../components/VideoCard'
-import '../styles/about.css'
+import '../styles/shared.css'
 import '../styles/animation.css'
 import '../styles/reel.css'
 

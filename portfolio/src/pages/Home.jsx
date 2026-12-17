@@ -1,6 +1,6 @@
 import Navbar from '../components/Navbar'
 import ReelPanel from '../components/ReelPanel'
-import '../styles/about.css'
+import '../styles/shared.css'
 import '../styles/home.css'
 import '../styles/reel.css'
 

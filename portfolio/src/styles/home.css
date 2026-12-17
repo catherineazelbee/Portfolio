@@ -1,19 +1,14 @@
-/* home.css - homepage only
+/* home.css - homepage only */
+
 /* ========================================
    INTRO — photo left, bio right
    ======================================== */
 .home-intro {
-  min-height: 0;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 140px 40px 60px;
-  background: linear-gradient(
-    180deg,
-    #ffffff 0%,
-    #ffffff 45%,
-    var(--purple-lightest) 100%
-  );
+  background-color: var(--purple-lightest);
 }
 
 .home-intro-inner {
@@ -39,7 +34,6 @@
 }
 
 .home-name {
-  font-family: 'Outfit', sans-serif;
   font-size: 60px;
   font-weight: 800;
   letter-spacing: -2px;
@@ -49,7 +43,6 @@
 }
 
 .home-role {
-  font-family: 'Outfit', sans-serif;
   font-size: 21px;
   font-weight: 500;
   color: var(--purple-darker);
@@ -57,7 +50,6 @@
 }
 
 .home-bio {
-  font-family: 'Outfit', sans-serif;
   font-size: 18px;
   line-height: 1.8;
   color: var(--text-medium);
@@ -75,11 +67,7 @@
   display: flex;
   justify-content: center;
   padding: 10px 40px 60px;
-  background: linear-gradient(
-    180deg,
-    var(--purple-lightest) 0%,
-    var(--purple-light) 100%
-  );
+  background-color: var(--purple-lightest);
 }
 
 .home-links .hero-buttons {
@@ -95,12 +83,11 @@
    SPLIT SECTION SHELL
    ======================================== */
 .home-split {
-  background-color: var(--purple-light);
+  background-color: var(--purple-lightest);
   padding-bottom: 0;
 }
 
 .home-split-title {
-  font-family: 'Outfit', sans-serif;
   font-size: 38px;
   font-weight: 700;
   color: var(--text-dark);
@@ -110,7 +97,6 @@
 }
 
 .home-split-sub {
-  font-family: 'Outfit', sans-serif;
   font-size: 17px;
   color: var(--text-medium);
   text-align: center;
@@ -134,7 +120,6 @@
    ======================================== */
 @media (max-width: 1024px) {
   .home-intro {
-    min-height: auto;
     padding: 130px 32px 70px;
   }
 
@@ -153,7 +138,7 @@
     font-size: 48px;
   }
 
-.home-split-grid {
+  .home-split-grid {
     grid-template-columns: 1fr;
     padding: 0 24px 60px;
   }
@@ -176,10 +161,6 @@
 
   .home-bio {
     font-size: 16px;
-  }
-
-  .home-links {
-    padding: 56px 24px 70px;
   }
 
   .home-split-title {

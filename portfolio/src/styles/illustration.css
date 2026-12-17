@@ -99,7 +99,6 @@
 }
 
 .modal-title {
-    font-family: 'Outfit', sans-serif;
     font-size: 28px;
     font-weight: 600;
     color: #ffffff;
@@ -107,7 +106,6 @@
 }
 
 .modal-subtitle {
-    font-family: 'Outfit', sans-serif;
     font-size: 16px;
     color: rgba(255, 255, 255, 0.75);
     margin: 0;
@@ -154,16 +152,6 @@
     }
 }
 
-.modal-description {
-    flex: 1;
-    color: #333;
-    font-size: 1.5rem;
-    max-height: 80vh;
-    overflow-y: auto;
-    text-align: center;
-    padding: 50px;
-}
-
 .see-project-btn {
     position: absolute;
     top: 50%;
@@ -171,7 +159,6 @@
     transform: translate(-50%, -50%);
     background-color: #dcd7f8;
     color: #2d2a3e;
-    font-family: 'Outfit', sans-serif;
     font-size: 15px;
     font-weight: 600;
     padding: 14px 28px;

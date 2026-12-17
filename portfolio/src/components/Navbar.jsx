@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom'
-import '../styles/about.css'
+import '../styles/shared.css'
 
 function Navbar() {
   return (

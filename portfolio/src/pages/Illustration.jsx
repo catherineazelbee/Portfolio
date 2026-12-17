@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Navbar from '../components/Navbar'
-import '../styles/about.css'
+import '../styles/shared.css'
 import '../styles/illustration.css'
 
 // Import media

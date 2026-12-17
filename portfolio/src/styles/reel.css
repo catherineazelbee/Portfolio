@@ -1,4 +1,4 @@
-/* reel.css
+/* reel.css */
 
 /* ========================================
    HOMEPAGE SPLIT PANELS
@@ -60,7 +60,6 @@
 }
 
 .reel-panel-label {
-  font-family: 'Outfit', sans-serif;
   font-size: 46px;
   font-weight: 800;
   letter-spacing: -1.5px;
@@ -70,7 +69,6 @@
 }
 
 .reel-panel-blurb {
-  font-family: 'Outfit', sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 1.6;
@@ -85,7 +83,6 @@
   padding: 12px 30px;
   border: 2px solid rgba(255, 255, 255, 0.75);
   border-radius: 50px;
-  font-family: 'Outfit', sans-serif;
   font-size: 15px;
   font-weight: 600;
   color: var(--white);
@@ -188,7 +185,6 @@
 @media (hover: none) {
   .reel-panel-video {
     filter: brightness(42%) saturate(0.95);
-    transform: scale(1);
   }
 
   .reel-panel-cta {

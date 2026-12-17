@@ -33,7 +33,6 @@
 }
 
 .contact-name {
-  font-family: 'Outfit', sans-serif;
   font-size: 48px;
   font-weight: 700;
   color: var(--text-dark, #2d2a3e);
@@ -41,7 +40,6 @@
 }
 
 .contact-role {
-  font-family: 'Outfit', sans-serif;
   font-size: 20px;
   color: var(--purple-darker, #8b7fc7);
   font-weight: 500;
@@ -49,7 +47,6 @@
 }
 
 .contact-subtitle {
-  font-family: 'Outfit', sans-serif;
   font-size: 17px;
   color: var(--text-medium, #5a5670);
   max-width: 400px;
@@ -66,7 +63,6 @@
 .contact-btn {
   background-color: var(--white, #ffffff);
   color: var(--text-dark, #2d2a3e);
-  font-family: 'Outfit', sans-serif;
   font-size: 15px;
   font-weight: 600;
   padding: 14px 28px;
