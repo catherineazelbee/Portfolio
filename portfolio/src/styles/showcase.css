@@ -386,9 +386,37 @@
   }
 }
 
+/* Closing note at the end of the pitch */
+.pitch .pitch-footer {
+  width: 100%;
+  max-width: 800px;
+  margin: 70px auto 60px;
+  padding: 36px 20px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  text-align: center;
+}
+
+.pitch .pitch-footer .pitch-byline {
+  margin-bottom: 14px;
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--purple-accent);
+}
+
+.pitch .pitch-footer .pitch-footer-note {
+  max-width: 620px;
+  margin: 0 auto;
+  font-size: 17px;
+  font-style: italic;
+  line-height: 1.75;
+  color: var(--text-medium);
+}
+
 /* ========================================
    SD9 RED / BLACK THEME
-   Applied only while the SD9 page is open (body.sd9-theme),
+   Applied only once the SD9 page is unlocked (body.sd9-theme),
    by re-pointing the site's color variables.
    ======================================== */
 body.sd9-theme {
@@ -405,22 +433,6 @@ body.sd9-theme {
   --white: #141414;
   --shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 15px 50px rgba(0, 0, 0, 0.5);
-}
-
-body.sd9-theme .password-submit {
-  color: #ffffff;
-}
-
-body.sd9-theme .password-submit:hover:not(:disabled) {
-  background-color: var(--purple-dark);
-}
-
-body.sd9-theme .password-input {
-  border-color: #4a4a4a;
-}
-
-body.sd9-theme .password-input:focus {
-  border-color: var(--purple-accent);
 }
 
 /* Section titles inside the pitch ("The World", "The Bounty Hunters"):
