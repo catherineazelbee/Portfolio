@@ -1,0 +1,107 @@
+/* ========================================
+   SHARED.CSS - Site-wide components
+   Navigation, pill buttons, banner
+   (theme variables and base styles live in index.css)
+   ======================================== */
+
+/* ========================================
+   NAVIGATION
+   ======================================== */
+.tabs {
+  background-color: var(--purple-light);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.tabs ul {
+  display: flex;
+  justify-content: center;
+}
+
+.tabs a {
+  display: inline-block;
+  padding: 20px 30px;
+  color: var(--text-dark);
+  font-size: 16px;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.tabs a.active,
+.tabs a:hover {
+  background-color: var(--purple-main-select);
+}
+
+/* ========================================
+   HOME PILL BUTTONS
+   ======================================== */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-button {
+  background-color: var(--white);
+  color: var(--text-dark);
+  padding: 14px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 15px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.hero-button:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  background-color: var(--purple-light);
+}
+
+/* ========================================
+   BANNER (for other pages)
+   ======================================== */
+.banner-img {
+  width: 100%;
+  height: auto;
+  max-height: 250px;
+  margin-top: 62px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* ========================================
+   RESPONSIVE
+   ======================================== */
+@media (max-width: 768px) {
+  .tabs a {
+    padding: 16px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .tabs ul {
+    flex-wrap: wrap;
+  }
+
+  .tabs a {
+    padding: 12px 14px;
+    font-size: 12px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hero-button {
+    width: 200px;
+    text-align: center;
+  }
+}

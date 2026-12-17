@@ -1,5 +1,5 @@
 import Navbar from '../components/Navbar'
-import '../styles/about.css'
+import '../styles/shared.css'
 import '../styles/contact.css'
 
 import siggraphImg from '../assets/siggraph.jpg'

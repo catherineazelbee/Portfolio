@@ -1,35 +1,69 @@
-/* animation.css */
+/* animation.css
+   Project-listing layout shared by the Animation and Coding pages:
+   page shell, titles, the project grid and the project cards. */
 
-/* Page container with gradient background */
+/* ========================================
+   PAGE SHELL
+   ======================================== */
 .page-container {
   min-height: 100vh;
-  background: linear-gradient(180deg, 
+  background: linear-gradient(180deg,
     #ffffff 0%,
     #ffffff 5%,
-    var(--purple-lightest, #f5f3ff) 20%,
-    var(--purple-light, #dcd7f8) 100%
+    var(--purple-lightest) 20%,
+    var(--purple-light) 100%
   );
   padding: 100px 40px 60px;
 }
 
 .page-title {
-  font-family: 'Outfit', sans-serif;
   font-size: 28px;
   font-weight: 600;
   letter-spacing: -0.5px;
-  color: var(--text-dark, #2d2a3e);
+  color: var(--text-dark);
   text-align: center;
   margin-bottom: 20px;
 }
 
 .section-lead {
-  font-family: 'Outfit', sans-serif;
   font-size: 30px;
   font-weight: 600;
   letter-spacing: -0.3px;
-  color: var(--text-dark, #2d2a3e);
+  color: var(--text-dark);
   text-align: center;
   margin: 0 0 28px;
+}
+
+/* ========================================
+   PROJECT GRID
+   ======================================== */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ========================================
+   PROJECT CARD
+   ======================================== */
+.project-container {
+  background-color: var(--purple-light);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(75, 75, 75, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  position: relative;
+  padding: 20px;
+  cursor: pointer;
+}
+
+.project-container:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(75, 75, 75, 0.5);
 }
 
 /* Strip link underlines inside cards */
@@ -38,62 +72,36 @@
   color: inherit;
 }
 
-/* Grid layout: two columns, centered */
-.projects-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 30px;
-  max-width: 1500px;
-  margin: 0 auto;
-  padding: 0 40px;
-  box-sizing: border-box;
-}
-
-/* Card styling */
-.project-container {
-  background-color: var(--white, #ffffff);
-  border-radius: 16px;
-  overflow: hidden;
-  box-shadow: 0 4px 20px rgba(107, 91, 149, 0.12);
-  transition: transform 0.3s ease, box-shadow 0.3s ease;
-  text-align: center;
-  position: relative;
-  padding: 24px;
-}
-
-.project-container:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 12px 40px rgba(107, 91, 149, 0.2);
-}
-
-/* Title & description */
 .project-title {
-  font-family: 'Outfit', sans-serif;
-  font-size: 22px;
-  color: var(--text-dark, #2d2a3e);
+  font-size: 20px;
+  color: #252325;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.project-skills {
+  font-size: 14px;
+  color: #252325;
   font-weight: 600;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .project-description {
-  font-family: 'Outfit', sans-serif;
-  font-size: 15px;
-  color: var(--text-medium, #5a5670);
+  font-size: 16px;
+  color: #252325;
   margin-bottom: 16px;
   line-height: 1.6;
 }
 
-/* Video styling */
 .animation-video {
   width: 100%;
   aspect-ratio: 16 / 9;
   object-fit: cover;
-  display: block;
   margin-bottom: 16px;
   border-radius: 10px;
 }
 
-/* Hover overlay button */
+/* Hover overlay button (animation cards) */
 .middle-button {
   position: absolute;
   top: 50%;
@@ -104,9 +112,8 @@
 }
 
 .middle-button-text {
-  background-color: var(--purple-light, #dcd7f8);
-  color: var(--text-dark, #2d2a3e);
-  font-family: 'Outfit', sans-serif;
+  background-color: var(--purple-light);
+  color: var(--text-dark);
   font-size: 15px;
   font-weight: 600;
   padding: 14px 28px;
@@ -122,15 +129,9 @@
   opacity: 1;
 }
 
-.project-skills {
-  font-family: 'Outfit', sans-serif;
-  font-size: 14px;
-  color: var(--purple-darker, #8b7fc7);
-  margin-bottom: 12px;
-  font-weight: 500;
-}
-
-/* Responsive */
+/* ========================================
+   RESPONSIVE
+   ======================================== */
 @media (max-width: 1024px) {
   .projects-grid {
     grid-template-columns: 1fr;
@@ -142,8 +143,8 @@
   .page-container {
     padding: 90px 24px 50px;
   }
-  
-.page-title {
+
+  .page-title {
     font-size: 22px;
     margin-bottom: 14px;
   }
@@ -152,13 +153,13 @@
     font-size: 18px;
     margin-bottom: 22px;
   }
-  
-  .projects-grid {
-    gap: 24px;
-  }
-  
+
   .project-title {
-    font-size: 20px;
+    font-size: 18px;
+  }
+
+  .project-description {
+    font-size: 14px;
   }
 }
 
@@ -166,21 +167,28 @@
   .page-container {
     padding: 80px 16px 40px;
   }
-  
-.page-title {
+
+  .page-title {
     font-size: 20px;
   }
-  
-  .project-container {
-    padding: 16px;
-  }
-  
+
   .project-title {
-    font-size: 18px;
+    font-size: 16px;
   }
-  
+
+  .project-description {
+    font-size: 12px;
+  }
+
   .middle-button-text {
     font-size: 13px;
     padding: 10px 20px;
+  }
+}
+
+@media (min-width: 1600px) {
+  .projects-grid {
+    gap: 60px;
+    padding: 60px;
   }
 }

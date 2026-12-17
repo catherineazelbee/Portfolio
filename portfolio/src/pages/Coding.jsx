@@ -1,6 +1,6 @@
 import Navbar from '../components/Navbar'
 import CodingCard from '../components/CodingCard'
-import '../styles/about.css'
+import '../styles/shared.css'
 import '../styles/animation.css'
 import '../styles/coding.css'
 import '../styles/illustration.css'

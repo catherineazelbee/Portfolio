@@ -1,6 +1,26 @@
 /* ========================================
-   INDEX.CSS - Base Reset & Defaults
+   INDEX.CSS - Fonts, theme variables, reset & base defaults
+   (loaded once, globally, from main.jsx)
    ======================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+
+/* Theme variables */
+:root {
+  --purple-lightest: #f5f3ff;
+  --purple-light: #dcd7f8;
+  --purple-main-select: #c4bee4;
+  --purple-main: #c4bdef;
+  --purple-dark: #a89ed4;
+  --purple-darker: #8b7fc7;
+  --purple-accent: #6b5b95;
+  --text-dark: #2d2a3e;
+  --text-medium: #5a5670;
+  --white: #ffffff;
+  --shadow: 0 8px 30px rgba(107, 91, 149, 0.15);
+  --shadow-lg: 0 15px 50px rgba(107, 91, 149, 0.2);
+  --transition: all 0.3s ease;
+}
 
 /* Reset default margins and paddings */
 *,
@@ -11,36 +31,49 @@
   box-sizing: border-box;
 }
 
-/* Smooth scrolling */
 html {
   scroll-behavior: smooth;
 }
 
-/* Base body styles */
 body {
   min-height: 100vh;
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--white);
+  color: var(--text-dark);
+  line-height: 1.6;
   text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
 }
 
-/* Remove list styles */
 ul,
 ol {
   list-style: none;
 }
 
-/* Make images easier to work with */
 img,
 video {
   max-width: 100%;
   display: block;
 }
 
-/* Inherit fonts for inputs and buttons */
+/* Inherit fonts for form controls */
 input,
 button,
 textarea,
 select {
   font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
 }
 
 /* Remove animations for people who prefer reduced motion */
@@ -53,17 +86,4 @@ select {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-}
-
-/* Links */
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-/* Remove default button styles */
-button {
-  background: none;
-  border: none;
-  cursor: pointer;
 }

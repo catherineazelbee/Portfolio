@@ -150,29 +150,6 @@
   box-shadow: 0 4px 20px rgba(107, 91, 149, 0.1);
 }
 
-.project-info-img-large2 {
-  max-width: 200px;
-  height: auto;
-  border-radius: 10px;
-}
-
-.project-info-img-small {
-  max-height: 300px;
-  width: auto;
-  border-radius: 10px;
-  transition: transform 0.3s ease;
-}
-
-.project-info-img-small:hover {
-  transform: scale(1.02);
-}
-
-.project-info-img-small2 {
-  max-width: 400px;
-  height: auto;
-  border-radius: 10px;
-}
-
 .project-info-quote-container {
   max-width: 700px;
   font-family: 'Outfit', sans-serif;

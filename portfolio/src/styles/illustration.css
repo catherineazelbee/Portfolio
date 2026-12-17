@@ -154,16 +154,6 @@
     }
 }
 
-.modal-description {
-    flex: 1;
-    color: #333;
-    font-size: 1.5rem;
-    max-height: 80vh;
-    overflow-y: auto;
-    text-align: center;
-    padding: 50px;
-}
-
 .see-project-btn {
     position: absolute;
     top: 50%;
