@@ -270,7 +270,6 @@
   padding: 40px 32px;
   background-color: var(--purple-light);
   border-radius: 8px;
-  box-shadow: 0 4px 12px rgba(75, 75, 75, 0.3);
   text-align: center;
 }
 
@@ -327,4 +326,167 @@
 .password-submit:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+
+/* ========================================
+   SERIES PITCH LAYOUT (SD9)
+   ======================================== */
+.title .pitch-byline {
+  font-size: 18px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--purple-accent);
+}
+
+.pitch .pitch-section {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto 10px;
+  padding: 0;
+}
+
+.pitch .pitch-section h2 {
+  margin: 20px 0 12px;
+}
+
+/* Premise: comfortable long-form reading */
+.pitch .pitch-body {
+  max-width: 800px;
+  font-size: 18px;
+  line-height: 1.85;
+}
+
+/* One continuous passage: no gap between paragraphs, indented first lines */
+.pitch .pitch-body p {
+  margin-bottom: 0;
+  text-indent: 2em;
+}
+
+/* The italic logline is a single line of text, so no indent */
+.pitch .pitch-italic p {
+  text-indent: 0;
+}
+
+.pitch .pitch-italic {
+  font-style: italic;
+}
+
+.pitch .pitch-centered {
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .title .pitch-byline {
+    font-size: 14px;
+  }
+
+  .pitch .pitch-body {
+    font-size: 16px;
+  }
+}
+
+/* ========================================
+   SD9 RED / BLACK THEME
+   Applied only while the SD9 page is open (body.sd9-theme),
+   by re-pointing the site's color variables.
+   ======================================== */
+body.sd9-theme {
+  --purple-lightest: #0b0b0b;   /* page background */
+  --purple-light: #1a1a1a;      /* nav, cards */
+  --purple-main-select: #6e0d12; /* nav hover / active */
+  --purple-main: #c4121a;
+  --purple-dark: #a30d14;
+  --purple-darker: #d6161f;
+  --purple-accent: #e01b24;     /* red accent */
+  --purple-deep: #ff4d55;
+  --text-dark: #f5f5f5;
+  --text-medium: #bdbdbd;
+  --white: #141414;
+  --shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 15px 50px rgba(0, 0, 0, 0.5);
+}
+
+body.sd9-theme .password-submit {
+  color: #ffffff;
+}
+
+body.sd9-theme .password-submit:hover:not(:disabled) {
+  background-color: var(--purple-dark);
+}
+
+body.sd9-theme .password-input {
+  border-color: #4a4a4a;
+}
+
+body.sd9-theme .password-input:focus {
+  border-color: var(--purple-accent);
+}
+
+/* Section titles inside the pitch ("The World", "The Bounty Hunters"):
+   keep them close to the section that follows */
+.pitch .title {
+  margin-top: 56px;
+}
+
+.pitch .title h1 {
+  margin-bottom: 0;
+  line-height: 1.2;
+}
+
+.pitch .title + .pitch-section h2 {
+  margin-top: 8px;
+}
+
+/* SD9 page only: Times New Roman (everything inherits from body) */
+body.sd9-theme {
+  font-family: 'Times New Roman', Times, serif;
+}
+
+/* Character sections: portrait beside the text (SD9) */
+.pitch .character-row {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.pitch .character-row .pitch-body {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Image on the right side */
+.pitch .character-row-reverse {
+  flex-direction: row-reverse;
+}
+
+/* Every character gets the same fixed box, whatever the imported image size;
+   the image is scaled to fit inside it (object-fit: contain). */
+.pitch .character-frame {
+  width: 280px;
+  height: 600px;
+  flex-shrink: 0;
+}
+
+/* Thin white outline (SVG filter #sd9-outline, defined in SD9.jsx), then a soft
+   black drop shadow on top of the outlined figure. */
+.pitch .character-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: url(#sd9-outline) drop-shadow(4px 7px 7px rgba(0, 0, 0, 0.55));
+}
+
+@media (max-width: 768px) {
+  .pitch .character-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .pitch .character-frame {
+    width: 200px;
+    height: 430px;
+  }
 }
