@@ -3,7 +3,7 @@ import Navbar from '../../components/Navbar'
 import '../../styles/shared.css'
 import '../../styles/showcase.css'
 
-// Character art
+// Character Images
 import maxImg from '../../assets/sd9/individual-max.png'
 import blairImg from '../../assets/sd9/individual-blair.png'
 import kiImg from '../../assets/sd9/individual-ki.png'
@@ -110,11 +110,13 @@ function SD9() {
     () => sessionStorage.getItem(STORAGE_KEY) === 'true'
   )
 
-  // Red/black theme for this page only (see body.sd9-theme in showcase.css)
+  // Red/black theme + serif font apply only once unlocked (see body.sd9-theme in showcase.css);
+  // the password screen keeps the site's normal look
   useEffect(() => {
+    if (!unlocked) return
     document.body.classList.add('sd9-theme')
     return () => document.body.classList.remove('sd9-theme')
-  }, [])
+  }, [unlocked])
 
   // Keep this page out of search engines
   useEffect(() => {
@@ -143,7 +145,6 @@ function SD9() {
             {/* Content Container */}
             <div className="content-container">
               <div className="project-info-container pitch-section">
-                <h2>Logline</h2>
                 <div className="project-info-text pitch-body pitch-italic">
                   <p>The arrival of a dangerous assassin threatens to uproot the work of semihuman bounty hunters working to save their underground community.</p>
                 </div>
@@ -253,6 +254,11 @@ function SD9() {
                   <p>Having lived in underground facilities his entire life and being the main person attempting to replicate human technology underground, Lewie has the closest relationships with the underground community. He’s more in tune with the opposition to the current semihuman reliance on bounty work, but often avoids these discrepancies between his role as a bounty hunter and the discretion of the underground semihumans. Lewis also gets personal satisfaction through the work of discovering the aboveground for himself, as his passion for invention is able to come to fruition through what he’s able to acquire aboveground from the bounty work.</p>
                 </div>
               </div>
+            </div>
+            {/* End of pitch */}
+            <div className="pitch-footer">
+              <h5 className="pitch-byline">Original Series Pitch by Catherine Azelby</h5>
+              <p className="pitch-footer-note">The rest of the 18-page pitch document is a work-in-progress. If you are interested in reading or learning more, please email me at azelbycatherine@gmail.com! </p>
             </div>
           </div>
         </>
