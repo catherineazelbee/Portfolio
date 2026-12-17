@@ -3,7 +3,7 @@
    (loaded once, globally, from main.jsx)
    ======================================== */
 
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap');
 
 /* Theme variables */
 :root {
@@ -14,6 +14,7 @@
   --purple-dark: #a89ed4;
   --purple-darker: #8b7fc7;
   --purple-accent: #6b5b95;
+  --purple-deep: #5b4b8a;
   --text-dark: #2d2a3e;
   --text-medium: #5a5670;
   --white: #ffffff;
@@ -37,8 +38,8 @@ html {
 
 body {
   min-height: 100vh;
-  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
-  background-color: var(--white);
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--purple-lightest);
   color: var(--text-dark);
   line-height: 1.6;
   text-rendering: optimizeSpeed;

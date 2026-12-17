@@ -40,7 +40,6 @@
 }
 
 .title {
-  font-family: 'Outfit', sans-serif;
   font-size: 20px;
   color: var(--text-dark, #2d2a3e);
   display: flex;
@@ -58,14 +57,12 @@
 }
 
 .title h1 {
-  font-family: 'Outfit', sans-serif;
   font-size: 42px;
   font-weight: 700;
   margin-bottom: 10px;
 }
 
 .small-title {
-  font-family: 'Outfit', sans-serif;
   color: var(--text-dark, #2d2a3e);
   display: flex;
   flex-direction: column;
@@ -86,7 +83,6 @@
 }
 
 .credit {
-  font-family: 'Outfit', sans-serif;
   font-size: 15px;
   color: var(--text-medium, #5a5670);
   line-height: 1.8;
@@ -100,7 +96,6 @@
 }
 
 .project-info-container {
-  font-family: 'Outfit', sans-serif;
   color: var(--text-dark, #2d2a3e);
   display: flex;
   flex-direction: column;
@@ -117,7 +112,6 @@
 
 .project-info-text {
   max-width: 800px;
-  font-family: 'Outfit', sans-serif;
   font-size: 16px;
   line-height: 1.8;
   color: var(--text-medium, #5a5670);
@@ -152,7 +146,6 @@
 
 .project-info-quote-container {
   max-width: 700px;
-  font-family: 'Outfit', sans-serif;
   font-size: 18px;
   line-height: 1.8;
   color: var(--text-medium, #5a5670);

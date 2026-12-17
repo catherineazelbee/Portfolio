@@ -7,12 +7,7 @@
    ======================================== */
 .page-container {
   min-height: 100vh;
-  background: linear-gradient(180deg,
-    #ffffff 0%,
-    #ffffff 5%,
-    var(--purple-lightest) 20%,
-    var(--purple-light) 100%
-  );
+  background-color: var(--purple-lightest);
   padding: 100px 40px 60px;
 }
 
@@ -81,7 +76,7 @@
 
 .project-skills {
   font-size: 14px;
-  color: #252325;
+  color: var(--purple-deep);
   font-weight: 600;
   margin-bottom: 10px;
 }
